@@ -1,0 +1,21 @@
+{
+  "name": "jsx-runtime2",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "exports": {
+    "./jsx-runtime": "./jsx-runtime.ts"
+  },
+  "scripts": {
+    "tsc": "tsc",
+    "server": "http-server ./public"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "typescript": "^6.0.3"
+  }
+}
